@@ -1,0 +1,57 @@
+symptom,category
+"My computer is very slow and takes ages to open programs",Performance
+"Applications freeze when I try to use them",Performance
+"My laptop is lagging and responding slowly",Performance
+"The computer becomes slow when many tabs are open",Performance
+"Programs take a long time to start",Performance
+"My PC performance drops when multitasking",Performance
+"The system is sluggish after startup",Performance
+"Everything takes too long and the fan is running hard",Performance
+"My monitor says no signal",Display
+"The laptop screen is black but the power light is on",Display
+"I can hear the computer but there is no picture",Display
+"The screen flickers when I move the lid",Display
+"My external display is blank",Display
+"The monitor keeps going into standby",Display
+"My screen has strange lines and artifacts",Display
+"The display is not detected by Windows",Display
+"My Wi-Fi keeps disconnecting",Network
+"The internet is connected but websites do not load",Network
+"My laptop cannot find the wireless network",Network
+"The network connection is very unstable",Network
+"Web pages fail because there is no internet",Network
+"My computer has a limited network connection",Network
+"The Wi-Fi signal is weak on my PC",Network
+"My network adapter is not connecting",Network
+"My laptop battery is not charging",Power
+"The computer turns off when I unplug the charger",Power
+"My power adapter is not working",Power
+"The laptop will not turn on",Power
+"The charging light does not come on",Power
+"My computer shuts down unexpectedly when on battery",Power
+"The battery percentage stays at zero",Power
+"My device only works when plugged into power",Power
+"My hard drive is almost full",Storage
+"Windows says there is not enough disk space",Storage
+"My computer cannot save files because storage is full",Storage
+"The drive is not showing up in File Explorer",Storage
+"Files take a long time to copy to the disk",Storage
+"My PC reports a disk error",Storage
+"The storage drive disconnects randomly",Storage
+"I need help because my SSD is nearly full",Storage
+"I keep seeing suspicious popups on my computer",Security
+"My browser redirects me to strange websites",Security
+"My computer may have a virus",Security
+"Unknown applications start by themselves",Security
+"My antivirus reports a threat",Security
+"My browser has unwanted extensions",Security
+"I clicked a suspicious link and now popups appear",Security
+"My computer is showing ransomware messages",Security
+"My speakers have no sound",Audio
+"My headphones are connected but audio is silent",Audio
+"The microphone is not detected",Audio
+"My laptop sound is crackling",Audio
+"Audio is coming from the wrong output device",Audio
+"The microphone volume is extremely low",Audio
+"My computer audio keeps cutting out",Audio
+"Windows cannot find my audio device",Audio
